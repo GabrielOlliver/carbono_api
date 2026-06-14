@@ -40,3 +40,8 @@ docker compose up --build
 ```
 
 ### 5. Acesse a API
+Importe a collection no Insomnia:
+1. Abra o Insomnia
+2. Clique em **Import**
+3. Selecione o arquivo 'docs/ESG-Carbon-API-Insomnia.yaml'
+4. Todos os endpoints já estarão configurados!
